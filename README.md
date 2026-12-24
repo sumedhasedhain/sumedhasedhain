@@ -97,9 +97,9 @@ These are student research projects on public data sets. None is peer reviewed o
 
 ## the garden
 
-One tulip for every week I contributed in the past year. The taller the stem, the busier the week.
+One tulip for each public project here, coloured by its main language.
 
-<p align="center"><img src="assets/garden.svg" width="100%" alt="A row of tulips showing contributions for each week of the past year, with the number of public repositories and their main languages"></p>
+<p align="center"><img src="assets/garden.svg" width="100%" alt="A row of tulips, one for each public repository, coloured by main language"></p>
 
 <p align="center"><img src="assets/closing.svg" width="260" alt="Three pink tulips tied with a ribbon"></p>
 
